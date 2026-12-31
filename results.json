@@ -1,0 +1,431 @@
+{
+  "synthetic_data": true,
+  "disclaimer": "All data are synthetic simulations. This is not a medical device and must never be used for diagnosis.",
+  "seed": 42,
+  "n_patients": 1600,
+  "split_sizes": {
+    "train": 960,
+    "val": 320,
+    "test": 320
+  },
+  "n_features": 72,
+  "feature_names": [
+    "median_motor_distal_latency",
+    "median_motor_log_amplitude",
+    "median_motor_amp_ratio",
+    "median_motor_area",
+    "median_motor_duration",
+    "median_motor_cv",
+    "median_motor_cv_ratio",
+    "median_motor_prox_amp_ratio",
+    "median_motor_prox_area_ratio",
+    "median_motor_dispersion_index",
+    "ulnar_motor_distal_latency",
+    "ulnar_motor_log_amplitude",
+    "ulnar_motor_amp_ratio",
+    "ulnar_motor_area",
+    "ulnar_motor_duration",
+    "ulnar_motor_cv",
+    "ulnar_motor_cv_ratio",
+    "ulnar_motor_prox_amp_ratio",
+    "ulnar_motor_prox_area_ratio",
+    "ulnar_motor_dispersion_index",
+    "peroneal_motor_distal_latency",
+    "peroneal_motor_log_amplitude",
+    "peroneal_motor_amp_ratio",
+    "peroneal_motor_area",
+    "peroneal_motor_duration",
+    "peroneal_motor_cv",
+    "peroneal_motor_cv_ratio",
+    "peroneal_motor_prox_amp_ratio",
+    "peroneal_motor_prox_area_ratio",
+    "peroneal_motor_dispersion_index",
+    "tibial_motor_distal_latency",
+    "tibial_motor_log_amplitude",
+    "tibial_motor_amp_ratio",
+    "tibial_motor_area",
+    "tibial_motor_duration",
+    "tibial_motor_cv",
+    "tibial_motor_cv_ratio",
+    "tibial_motor_prox_amp_ratio",
+    "tibial_motor_prox_area_ratio",
+    "tibial_motor_dispersion_index",
+    "median_sensory_peak_latency",
+    "median_sensory_log_amplitude",
+    "median_sensory_amp_ratio",
+    "median_sensory_area",
+    "median_sensory_duration",
+    "ulnar_sensory_peak_latency",
+    "ulnar_sensory_log_amplitude",
+    "ulnar_sensory_amp_ratio",
+    "ulnar_sensory_area",
+    "ulnar_sensory_duration",
+    "sural_sensory_peak_latency",
+    "sural_sensory_log_amplitude",
+    "sural_sensory_amp_ratio",
+    "sural_sensory_area",
+    "sural_sensory_duration",
+    "radial_sensory_peak_latency",
+    "radial_sensory_log_amplitude",
+    "radial_sensory_amp_ratio",
+    "radial_sensory_area",
+    "radial_sensory_duration",
+    "f_wave_persistence",
+    "f_wave_min_latency",
+    "f_wave_mean_latency",
+    "f_wave_chronodispersion",
+    "f_wave_latency_std",
+    "f_wave_mean_amplitude",
+    "agg_mean_cv_ratio",
+    "agg_min_cv_ratio",
+    "agg_geomean_amp_ratio",
+    "agg_geomean_sensory_amp_ratio",
+    "agg_mean_dispersion_index",
+    "agg_max_dispersion_index"
+  ],
+  "model": {
+    "architecture": [
+      72,
+      64,
+      32,
+      4
+    ],
+    "parameters": 6884,
+    "epochs": 80,
+    "optimizer": "Adam (from scratch)",
+    "final_train_loss": 0.012111337480127606,
+    "final_val_accuracy": 0.965625
+  },
+  "mlp_validation": {
+    "accuracy": 0.965625,
+    "macro_f1": 0.9656241454744325,
+    "log_loss": 0.1253289951701121,
+    "ovr_roc_auc_macro": 0.9965755208333333,
+    "ovr_roc_auc_per_class": {
+      "normal": 0.99921875,
+      "demyelinating": 0.9967708333333334,
+      "axonal": 0.9990104166666667,
+      "mixed": 0.9913020833333334
+    },
+    "per_class": {
+      "normal": {
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "support": 80
+      },
+      "demyelinating": {
+        "precision": 0.9506172839506173,
+        "recall": 0.9625,
+        "f1": 0.9565217391304348,
+        "support": 80
+      },
+      "axonal": {
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "support": 80
+      },
+      "mixed": {
+        "precision": 0.9620253164556962,
+        "recall": 0.95,
+        "f1": 0.9559748427672956,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        78,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        77,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        78,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        76
+      ]
+    ],
+    "n_samples": 320
+  },
+  "mlp_test": {
+    "accuracy": 0.95,
+    "macro_f1": 0.9499747592345282,
+    "log_loss": 0.21202080957516892,
+    "ovr_roc_auc_macro": 0.9971875,
+    "ovr_roc_auc_per_class": {
+      "normal": 0.9991145833333334,
+      "demyelinating": 0.9963020833333334,
+      "axonal": 0.9988020833333333,
+      "mixed": 0.99453125
+    },
+    "per_class": {
+      "normal": {
+        "precision": 0.9743589743589743,
+        "recall": 0.95,
+        "f1": 0.9620253164556962,
+        "support": 80
+      },
+      "demyelinating": {
+        "precision": 0.9176470588235294,
+        "recall": 0.975,
+        "f1": 0.9454545454545454,
+        "support": 80
+      },
+      "axonal": {
+        "precision": 0.9506172839506173,
+        "recall": 0.9625,
+        "f1": 0.9565217391304348,
+        "support": 80
+      },
+      "mixed": {
+        "precision": 0.9605263157894737,
+        "recall": 0.9125,
+        "f1": 0.935897435897436,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        76,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        78,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        77,
+        1
+      ],
+      [
+        0,
+        7,
+        0,
+        73
+      ]
+    ],
+    "n_samples": 320
+  },
+  "rule_baseline_test": {
+    "accuracy": 0.728125,
+    "macro_f1": 0.7268050834181474,
+    "log_loss": 0.8857192657131456,
+    "ovr_roc_auc_macro": 0.8187500000000001,
+    "ovr_roc_auc_per_class": {
+      "normal": 0.8604166666666667,
+      "demyelinating": 0.7479166666666667,
+      "axonal": 0.9020833333333333,
+      "mixed": 0.7645833333333333
+    },
+    "per_class": {
+      "normal": {
+        "precision": 0.9830508474576272,
+        "recall": 0.725,
+        "f1": 0.8345323741007193,
+        "support": 80
+      },
+      "demyelinating": {
+        "precision": 0.9111111111111111,
+        "recall": 0.5125,
+        "f1": 0.6559999999999999,
+        "support": 80
+      },
+      "axonal": {
+        "precision": 0.6554621848739496,
+        "recall": 0.975,
+        "f1": 0.7839195979899497,
+        "support": 80
+      },
+      "mixed": {
+        "precision": 0.5773195876288659,
+        "recall": 0.7,
+        "f1": 0.6327683615819208,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        58,
+        0,
+        22,
+        0
+      ],
+      [
+        0,
+        41,
+        0,
+        39
+      ],
+      [
+        0,
+        0,
+        78,
+        2
+      ],
+      [
+        1,
+        4,
+        19,
+        56
+      ]
+    ],
+    "n_samples": 320
+  },
+  "mlp_test_shifted_recording_conditions": {
+    "accuracy": 0.846875,
+    "macro_f1": 0.843009433382518,
+    "log_loss": 1.0430527919105579,
+    "ovr_roc_auc_macro": 0.9570833333333334,
+    "ovr_roc_auc_per_class": {
+      "normal": 0.9985416666666667,
+      "demyelinating": 0.9907291666666667,
+      "axonal": 0.9802604166666666,
+      "mixed": 0.8588020833333333
+    },
+    "per_class": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 0.925,
+        "f1": 0.961038961038961,
+        "support": 80
+      },
+      "demyelinating": {
+        "precision": 0.6869565217391305,
+        "recall": 0.9875,
+        "f1": 0.8102564102564103,
+        "support": 80
+      },
+      "axonal": {
+        "precision": 0.9358974358974359,
+        "recall": 0.9125,
+        "f1": 0.9240506329113924,
+        "support": 80
+      },
+      "mixed": {
+        "precision": 0.8490566037735849,
+        "recall": 0.5625,
+        "f1": 0.6766917293233082,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        74,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        79,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        73,
+        7
+      ],
+      [
+        0,
+        34,
+        1,
+        45
+      ]
+    ],
+    "n_samples": 320
+  },
+  "rule_baseline_test_shifted": {
+    "accuracy": 0.4125,
+    "macro_f1": 0.36035437430786266,
+    "log_loss": 1.499897156508729,
+    "ovr_roc_auc_macro": 0.6083333333333333,
+    "ovr_roc_auc_per_class": {
+      "normal": 0.5375,
+      "demyelinating": 0.60625,
+      "axonal": 0.60625,
+      "mixed": 0.6833333333333333
+    },
+    "per_class": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 0.075,
+        "f1": 0.13953488372093023,
+        "support": 80
+      },
+      "demyelinating": {
+        "precision": 0.4461538461538462,
+        "recall": 0.3625,
+        "f1": 0.4,
+        "support": 80
+      },
+      "axonal": {
+        "precision": 0.5102040816326531,
+        "recall": 0.3125,
+        "f1": 0.38759689922480617,
+        "support": 80
+      },
+      "mixed": {
+        "precision": 0.36,
+        "recall": 0.9,
+        "f1": 0.5142857142857143,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        28,
+        17,
+        29
+      ],
+      [
+        0,
+        29,
+        6,
+        45
+      ],
+      [
+        0,
+        1,
+        25,
+        54
+      ],
+      [
+        0,
+        7,
+        1,
+        72
+      ]
+    ],
+    "n_samples": 320
+  },
+  "class_names": [
+    "normal",
+    "demyelinating",
+    "axonal",
+    "mixed"
+  ],
+  "runtime_seconds": 25.72
+}
